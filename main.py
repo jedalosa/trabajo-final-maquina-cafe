@@ -12,7 +12,7 @@ def main():
         elif opcion == "2":
             ver_historial()
         elif opcion == "3":
-            print("\n Muchas gracias por haber tomado nuestros riquísimos cafés)")
+            print("\n Muchas gracias por haber tomado nuestros riquísimos cafés")
             break
         else:
             print("Opción inválida, por favor indique una de las opciones sugeridas")
